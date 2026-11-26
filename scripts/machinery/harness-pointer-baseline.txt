@@ -1,0 +1,6 @@
+# harness-pointer-baseline — refs workspace-rooted ROTOS conocidos (anti-rot, HB 2026-06-08).
+# Baseline-ratchet SHRINK-ONLY: drená un ref (arreglá el puntero) → quitalo de acá.
+# NO agregués líneas a mano salvo que ratifiques un ref muerto deliberado.
+# Regen: python3 scripts/scan_harness_pointers.py --update-baseline
+.claude/skills/brand-expert/SKILL.md :: docs/domains/brand/INDEX.md
+.claude/skills/offer-expert/SKILL.md :: docs/domains/offer/INDEX.md
